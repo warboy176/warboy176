@@ -23,6 +23,8 @@ Projects published by warboy176. Every project below has its source repo and its
   [Source](https://github.com/warboy176/scrapeward) · [Project page](https://warboy176.github.io/scrapeward/)
 - **[thunderdome](https://github.com/warboy176/thunderdome)** — A self-hosted, graded pentest range: recon -> exploit -> privesc -> loot. Two boxes, three flags, one command. Built by Warboy (Network of Valhalla).  
   [Source](https://github.com/warboy176/thunderdome) · [Project page](https://warboy176.github.io/thunderdome/)
+- **[warboy-wardriver](https://github.com/warboy176/warboy-wardriver)** — Authorized WiFi rogue-device assessment & WPA handshake/PMKID capture (Scapy). Client-whitelist friendly-fire protection. By Warboy.  
+  [Source](https://github.com/warboy176/warboy-wardriver) · [Project page](https://warboy176.github.io/warboy-wardriver/)
 - **[wifi-dongle-wardriver](https://github.com/warboy176/wifi-dongle-wardriver)** — Passive WiFi mapper for a USB monitor-mode dongle - WiGLE CSV export, receive-only, no attacks. Built by Warboy.  
   [Source](https://github.com/warboy176/wifi-dongle-wardriver) · [Project page](https://warboy176.github.io/wifi-dongle-wardriver/)
 
@@ -57,7 +59,5 @@ Projects published by warboy176. Every project below has its source repo and its
   [Source](https://github.com/warboy176/ai-business-decision-workflow) · [Project page](https://warboy176.github.io/ai-business-decision-workflow/)
 - **[course-forge](https://github.com/warboy176/course-forge)** — One topic in, a complete online course out: lessons, self-checked quizzes, slides and a landing page, written by a local model. Free.  
   [Source](https://github.com/warboy176/course-forge) · [Project page](https://warboy176.github.io/course-forge/)
-- **[warboy-wardriver](https://github.com/warboy176/warboy-wardriver)** — Authorized WiFi rogue-device assessment & WPA handshake/PMKID capture (Scapy). Client-whitelist friendly-fire protection. By Warboy.  
-  [Source](https://github.com/warboy176/warboy-wardriver) · [Project page](https://warboy176.github.io/warboy-wardriver/)
 - **[reviewforge](https://github.com/warboy176/reviewforge)** — Turn a local business's own customer reviews into a clean, honest one-page website it owns.  
   [Source](https://github.com/warboy176/reviewforge) · [Project page](https://warboy176.github.io/reviewforge/)
