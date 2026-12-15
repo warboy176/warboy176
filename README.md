@@ -23,8 +23,6 @@ Projects published by warboy176. Every project below has its source repo and its
   [Source](https://github.com/warboy176/scrapeward) · [Project page](https://warboy176.github.io/scrapeward/)
 - **[thunderdome](https://github.com/warboy176/thunderdome)** — A self-hosted, graded pentest range: recon -> exploit -> privesc -> loot. Two boxes, three flags, one command. Built by Warboy (Network of Valhalla).  
   [Source](https://github.com/warboy176/thunderdome) · [Project page](https://warboy176.github.io/thunderdome/)
-- **[warboy-wardriver](https://github.com/warboy176/warboy-wardriver)** — Authorized WiFi rogue-device assessment & WPA handshake/PMKID capture (Scapy). Client-whitelist friendly-fire protection. By Warboy.  
-  [Source](https://github.com/warboy176/warboy-wardriver) · [Project page](https://warboy176.github.io/warboy-wardriver/)
 - **[wifi-dongle-wardriver](https://github.com/warboy176/wifi-dongle-wardriver)** — Passive WiFi mapper for a USB monitor-mode dongle - WiGLE CSV export, receive-only, no attacks. Built by Warboy.  
   [Source](https://github.com/warboy176/wifi-dongle-wardriver) · [Project page](https://warboy176.github.io/wifi-dongle-wardriver/)
 
@@ -43,6 +41,12 @@ Projects published by warboy176. Every project below has its source repo and its
 
 ## Tools & automation
 
+- **[ai-market-scanner](https://github.com/warboy176/ai-market-scanner)** — His bot turned $1,000 into $4,681 in 72 hours. Allegedly.  
+  [Source](https://github.com/warboy176/ai-market-scanner) · [Project page](https://warboy176.github.io/ai-market-scanner/)
+- **[warboy-wardriver](https://github.com/warboy176/warboy-wardriver)** — Authorized WiFi rogue-device assessment & WPA handshake/PMKID capture (Scapy). Client-whitelist friendly-fire protection. By Warboy.  
+  [Source](https://github.com/warboy176/warboy-wardriver) · [Project page](https://warboy176.github.io/warboy-wardriver/)
+- **[reelbuster-reelbutler-teardown](https://github.com/warboy176/reelbuster-reelbutler-teardown)** — Honest, fully-sourced claims-vs-reality teardown of ReelButler\x27s faceless-AI-on-autopilot pitch. No affiliate, nothing to buy.  
+  [Source](https://github.com/warboy176/reelbuster-reelbutler-teardown) · [Project page](https://warboy176.github.io/reelbuster-reelbutler-teardown/)
 - **[gta-vhs-filter-ai](https://github.com/warboy176/gta-vhs-filter-ai)** — Paying for a VHS filter? Four OpenCV tricks do it for free.  
   [Source](https://github.com/warboy176/gta-vhs-filter-ai) · [Project page](https://warboy176.github.io/gta-vhs-filter-ai/)
 - **[ai-character-workflow](https://github.com/warboy176/ai-character-workflow)** — An AI influencer pitched a $1M character studio. No code, just a funnel chart.  
