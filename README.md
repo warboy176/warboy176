@@ -41,6 +41,8 @@ Projects published by warboy176. Every project below has its source repo and its
 
 ## Tools & automation
 
+- **[lead-grading-dashboard](https://github.com/warboy176/lead-grading-dashboard)** — AI grades your leads B/A/S? It's just math.  
+  [Source](https://github.com/warboy176/lead-grading-dashboard) · [Project page](https://warboy176.github.io/lead-grading-dashboard/)
 - **[ai-market-scanner](https://github.com/warboy176/ai-market-scanner)** — His bot turned $1,000 into $4,681 in 72 hours. Allegedly.  
   [Source](https://github.com/warboy176/ai-market-scanner) · [Project page](https://warboy176.github.io/ai-market-scanner/)
 - **[warboy-wardriver](https://github.com/warboy176/warboy-wardriver)** — Authorized WiFi rogue-device assessment & WPA handshake/PMKID capture (Scapy). Client-whitelist friendly-fire protection. By Warboy.  
