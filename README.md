@@ -41,6 +41,8 @@ Projects published by warboy176. Every project below has its source repo and its
 
 ## Tools & automation
 
+- **[app-analysis-workflow](https://github.com/warboy176/app-analysis-workflow)** — No comment required.  
+  [Source](https://github.com/warboy176/app-analysis-workflow) · [Project page](https://warboy176.github.io/app-analysis-workflow/)
 - **[lead-grading-dashboard](https://github.com/warboy176/lead-grading-dashboard)** — AI grades your leads B/A/S? It's just math.  
   [Source](https://github.com/warboy176/lead-grading-dashboard) · [Project page](https://warboy176.github.io/lead-grading-dashboard/)
 - **[ai-market-scanner](https://github.com/warboy176/ai-market-scanner)** — His bot turned $1,000 into $4,681 in 72 hours. Allegedly.  
